@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# SQLite DB (if local only)
+*.sqlite3
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.swp
